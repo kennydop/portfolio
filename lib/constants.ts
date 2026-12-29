@@ -300,7 +300,7 @@ export const EXPERIENCE: Experience[] = [
     role: "Mobile Developer",
     period: "Jun 2022 – Feb 2024",
     type: "work",
-    location: "United States - Remote",
+    location: "California, United States - Remote",
   },
   {
     company: "Wi-flix",
@@ -314,7 +314,7 @@ export const EXPERIENCE: Experience[] = [
     role: "Software Developer",
     period: "Apr 2021 – Dec 2021",
     type: "work",
-    location: "United States - Remote",
+    location: "Kumasi, Ghana - Remote",
   },
 ];
 
